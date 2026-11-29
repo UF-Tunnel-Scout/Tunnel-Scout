@@ -13,8 +13,10 @@ Hope's write-ups also cover two things without specific days:
 - The Pi ↔ FC link (MAVProxy, plus the QGroundControl "Drone Tether" connection and the Xbox controller). Sometime between the BEC failure on Nov 6 and Monday.
 - Research on mapping the cave with the lidar (SLAM, ROS 2, HC-SR04 test rigs).
 
-**Next up:** mount the soldered BEC on the drone and scope its input when the battery is plugged in. Set up the Tango in QGC, then retry the flight in AltHold. Alex is getting Ubuntu and ROS on the Pi.
+Alex's retrospective [week 12 log](2026-11-15_alex-weekly-log.md) records the Ubuntu migration and SSH/internet setup through the laptop. By Nov 15 the Pi was reachable at 192.168.137.2. The [original Ubuntu notes](2026-11-12_alex-ubuntu-setup.pdf) and [work summary](2026-11-12_alex-work-summary.pdf) also cover earlier hardware research, camera and lidar testing, and the decision to move to Ubuntu instead of Docker. The documents were created Nov 12; not every passage has a confirmed work date.
+
+**Next up:** mount the soldered BEC on the drone and scope its input when the battery is plugged in. Set up the Tango in QGC, then retry the flight in AltHold. Alex's next step is to finish ROS 2 setup and verify the lidar on Ubuntu.
 
 Days: [Mon 11/9](2026-11-09.md) · [Tue 11/10](2026-11-10.md) · [Wed 11/11](2026-11-11.md) · [Thu 11/12](2026-11-12.md) · [Fri 11/13](2026-11-13_gabriel-daily-log.md)
 
-*From Discord, git history, Roberto's daily logs, Gabriel's notes, photos and Claude chat reports (including the Nov 13 BEC bench notes), and Hope's write-ups.*
+*From Discord, git history, Roberto's daily logs, Gabriel's notes, photos and Claude chat reports (including the Nov 13 BEC bench notes), Hope's write-ups, and Alex's original notes and retrospective log.*
