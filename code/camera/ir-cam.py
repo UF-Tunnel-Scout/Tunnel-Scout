@@ -1,6 +1,6 @@
 # FROM https://github.com/raspberrypi/picamera2
 
-
+from libcamera import controls
 import io
 import logging
 import socketserver
@@ -68,7 +68,13 @@ class StreamingServer(socketserver.ThreadingMixIn, server.HTTPServer):
     daemon_threads = True
 
 picam2 = Picamera2()
-picam2.configure(picam2.create_video_configuration(main={"size": (1280, 720)}))
+picam2.configure(picam2.create_video_configuration(main={"size": (1280, 720)}, sensor={"output_size": (1536, 864)}))
+picam2.set_controls({
+        "AfMode": controls.AfModeEnum.Manual,
+        "LensPosition": 0.5,
+        "ExposureTime": 2000,
+        "AnalogueGain": 8.0
+})
 output = StreamingOutput()
 picam2.start_recording(JpegEncoder(), FileOutput(output))
 
