@@ -41,7 +41,7 @@ ros2 topic hz /scan
 ros2 topic type /scan
 ```
 
-The C1 driver and scan rate were verified separately (see [week 13 log](../../project-updates/week-13-nov-16-to-nov-22/2026-11-22_alex-weekly-log.md)). The upstream driver was recorded at commit 3430009. No upstream driver source is copied into this repo.
+The C1 driver and scan rate were verified separately (see [week 13 log](../../project-updates/week-13-nov-16-to-nov-22/2026-11-22_alex-weekly-log.md)). The upstream driver was verified at [commit 3430009](https://github.com/Slamtec/sllidar_ros2/tree/3430009). Both `git status --short` and `git diff HEAD` returned no output. No upstream driver source is copied into this repo.
 
 ## Foxglove
 
@@ -105,7 +105,7 @@ find /usr/local ~/libcamera-src/build -name "_libcamera*.so" 2>/dev/null
 sudo apt install -y python3-kms++
 ```
 
-The history does not show the libcamera build commands or prove that the Python imports worked. The pip override above was used during troubleshooting; it is not recommended as a general setup procedure because it can interfere with system-managed packages.
+The local libcamera checkout was verified at [commit 670581c2](https://github.com/raspberrypi/libcamera/tree/670581c2) from the Raspberry Pi upstream repository. Both `git status --short` and `git diff HEAD` returned no output. The history does not show the libcamera build commands or prove that the Python imports worked. The pip override above was used during troubleshooting; it is not recommended as a general setup procedure because it can interfere with system-managed packages.
 
 The actual [IR camera script](../camera/ir-cam.py) was synced from the Pi, including manual focus, exposure, gain and sensor output size settings. Camera streaming on Ubuntu still needs verification.
 
