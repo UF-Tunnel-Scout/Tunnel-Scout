@@ -29,7 +29,41 @@ Retrospective verification screenshots were captured Nov 29. The Pi's displayed 
 - Scan rate test: reported averages between 9.983 and 10.022 Hz; final window of 96 scans averaged 9.990 Hz with a 1.5 ms timing standard deviation.
 - Foxglove bridge listening on port 8765 and advertising /scan.
 
-Screenshots to be added separately.
+Raspberry Pi 5 running Ubuntu 24.04.5 LTS, with 7.8 GiB usable RAM.
+
+![Raspberry Pi 5 running Ubuntu 24.04.5 LTS, with 7.8 GiB usable RAM.](raspberry-pi-ubuntu.png)
+
+Ethernet configuration in internet mode.
+
+![Ethernet configuration in internet mode.](ethernet-configuration.png)
+
+ROS 2 Jazzy environment and package count.
+
+![ROS 2 Jazzy environment and package count.](ros2-jazzy.png)
+
+Compiled lidar workspace and available executables.
+
+![Compiled lidar workspace and available executables.](ros2-workspace.png)
+
+CP210x USB serial adapter detected on /dev/ttyUSB0.
+
+![CP210x USB serial adapter detected on /dev/ttyUSB0.](rplidar-usb.png)
+
+C1 driver startup: health OK and 10 Hz scan mode.
+
+![C1 driver startup: health OK and 10 Hz scan mode.](rplidar-initialization.png)
+
+Measured /scan publishing rate, approximately 10 Hz.
+
+![Measured /scan publishing rate, approximately 10 Hz.](rplidar-scan-frequency.png)
+
+Foxglove Bridge listening on port 8765 and advertising /scan.
+
+![Foxglove Bridge listening on port 8765 and advertising /scan.](foxglove-bridge.png)
+
+Scan points displayed in Foxglove on the laptop. The JSON parsing error still needs investigation.
+
+![Scan points displayed in Foxglove on the laptop. The JSON parsing error still needs investigation.](foxglove-visualization.png)
 
 ## Sources
 
