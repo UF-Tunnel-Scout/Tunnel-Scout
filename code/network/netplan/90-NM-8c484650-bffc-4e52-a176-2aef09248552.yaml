@@ -1,0 +1,26 @@
+network:
+  version: 2
+  ethernets:
+    NM-8c484650-bffc-4e52-a176-2aef09248552:
+      renderer: NetworkManager
+      match:
+        name: "eth0"
+      addresses:
+      - "192.168.137.2/24"
+      nameservers:
+        addresses:
+        - 1.1.1.1
+        - 8.8.8.8
+      dhcp6: true
+      wakeonlan: true
+      networkmanager:
+        uuid: "8c484650-bffc-4e52-a176-2aef09248552"
+        name: "netmode"
+        passthrough:
+          connection.timestamp: "1795021720"
+          ethernet._: ""
+          ipv4.address1: "192.168.137.2/24,192.168.137.1"
+          ipv4.method: "manual"
+          ipv6.addr-gen-mode: "default"
+          ipv6.ip6-privacy: "-1"
+          proxy._: ""

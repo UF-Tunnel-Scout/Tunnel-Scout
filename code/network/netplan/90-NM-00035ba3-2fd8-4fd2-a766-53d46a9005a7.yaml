@@ -1,0 +1,22 @@
+network:
+  version: 2
+  ethernets:
+    NM-00035ba3-2fd8-4fd2-a766-53d46a9005a7:
+      renderer: NetworkManager
+      match:
+        name: "eth0"
+      addresses:
+      - "10.42.0.2/24"
+      wakeonlan: true
+      networkmanager:
+        uuid: "00035ba3-2fd8-4fd2-a766-53d46a9005a7"
+        name: "tether"
+        passthrough:
+          connection.autoconnect: "false"
+          connection.timestamp: "1795020052"
+          ethernet._: ""
+          ipv4.never-default: "true"
+          ipv6.addr-gen-mode: "default"
+          ipv6.method: "disabled"
+          ipv6.ip6-privacy: "-1"
+          proxy._: ""
